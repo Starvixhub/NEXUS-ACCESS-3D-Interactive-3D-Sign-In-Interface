@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXUS // ACCESS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="scene" id="scene">
+
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+    <div class="grid-floor"></div>
+
+    <header class="topbar">
+      <div class="brand"><span></span>NEXUS</div>
+      <div class="system">SECURE IDENTITY SYSTEM <b>v4.7.2</b></div>
+    </header>
+
+    <div class="orbit orbit-a"></div>
+    <div class="orbit orbit-b"></div>
+    <div class="orbit orbit-c"></div>
+
+    <div class="portal">
+      <div class="portal-ring ring-back"></div>
+      <div class="portal-ring ring-mid"></div>
+      <div class="portal-ring ring-front"></div>
+
+      <div class="portal-core">
+        <div class="core-dot"></div>
+        <div class="core-line line-x"></div>
+        <div class="core-line line-y"></div>
+      </div>
+    </div>
+
+    <section class="login-wrap">
+      <div class="depth-label label-left">
+        <span>NODE</span>
+        <strong>07</strong>
+      </div>
+
+      <div class="depth-label label-right">
+        <span>ENCRYPTION</span>
+        <strong>256-AES</strong>
+      </div>
+
+      <div class="login-card" id="card">
+        <div class="card-glow"></div>
+        <div class="scan"></div>
+
+        <div class="card-top">
+          <div class="mini-logo">N</div>
+          <span>AUTHORIZATION</span>
+          <span class="status"><i></i> ONLINE</span>
+        </div>
+
+        <div class="identity">
+          <p class="eyebrow">WELCOME BACK</p>
+          <h1>Enter the<br><em>Nexus.</em></h1>
+          <p class="sub">Your identity is the key to the system.</p>
+        </div>
+
+        <form id="loginForm">
+          <label>
+            <span>IDENTITY</span>
+            <div class="input-shell">
+              <b>@</b>
+              <input id="email" type="email" placeholder="operator@nexus.io" autocomplete="email" required>
+            </div>
+          </label>
+
+          <label>
+            <span>ACCESS KEY</span>
+            <div class="input-shell">
+              <b>◈</b>
+              <input id="password" type="password" placeholder="••••••••••••" autocomplete="current-password" required>
+              <button class="show" type="button" id="toggle">SHOW</button>
+            </div>
+          </label>
+
+          <div class="options">
+            <label class="remember">
+              <input type="checkbox">
+              <span>REMEMBER NODE</span>
+            </label>
+            <a href="#">RECOVER ACCESS</a>
+          </div>
+
+          <button class="access" type="submit">
+            <span>AUTHENTICATE</span>
+            <b>↗</b>
+          </button>
+        </form>
+
+        <div class="divider"><span>OR CONTINUE WITH</span></div>
+
+        <div class="providers">
+          <button type="button">G</button>
+          <button type="button"></button>
+          <button type="button">⌁</button>
+        </div>
+
+        <div class="card-footer">
+          <span>PROTECTED CONNECTION</span>
+          <span class="lock">⌁ TLS 1.3</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="coordinates">
+      <span>LAT 35.6895</span>
+      <span>LON 139.6917</span>
+      <span>ZONE 07</span>
+    </div>
+
+    <footer class="realm-footer">
+      <span class="footer-copyright">© 2026 NEXUS // ACCESS</span>
+      <span class="footer-author">SINA REZAEI</span>
+      <span class="footer-brands">
+        <a href="https://starvixdev.github.io/" target="_blank" rel="noopener noreferrer">STARVIXDEV</a>
+        <i>✦</i>
+        <a href="https://starvixhub.github.io/" target="_blank" rel="noopener noreferrer">STARVIXHUB</a>
+      </span>
+    </footer>
+
+    <div class="toast" id="toast">AUTHENTICATION REQUEST SENT</div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
