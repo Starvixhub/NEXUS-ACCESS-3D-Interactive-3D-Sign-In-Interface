@@ -12,10 +12,6 @@ The experience combines an interactive login interface, layered orbital geometry
 
 With a deep black environment, electric cyan accents, violet highlights, and futuristic typography, NEXUS ACCESS creates a distinctive digital identity focused on immersive visual presentation and interactive frontend development.
 
-<p align="center">
-  <img src="NEXUS-ACCESS-3D.png" alt="NEXUS ACCESS 3D Interface Preview" width="100%">
-</p>
-
 ## ✨ Experience
 
 - Futuristic cyberpunk authentication interface
